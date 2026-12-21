@@ -196,3 +196,30 @@ h1 em,h2 em,.nav a.active,.eyebrow,.service-no,.product-kicker,.card-arrow,.unde
 .product-image.product-poles{background-image:url('assets/tx2.png')}
 .tile-structure{background-image:url('assets/tx3.png')}
 .tile-metal{background-image:url('assets/tx1.png')}
+
+
+/* Páginas de detalhe das categorias de produtos */
+.detail-hero{min-height:390px;display:flex;align-items:center}
+.detail-hero h1{font-size:clamp(3rem,6vw,5.3rem)}
+.poles-hero{background-image:url('assets/tx2.png')}
+.structures-hero{background-image:url('assets/tx3.png')}
+.metals-hero{background-image:url('assets/tx1.png')}
+.detail-intro{display:grid;grid-template-columns:.7fr 1.3fr;gap:55px;align-items:start}
+.detail-intro>div:first-child h3{font:700 25px Manrope;margin:0 0 12px}
+.detail-intro>div:first-child p,.detail-split>div:first-child>p:last-child{color:#E1E5E7;font-size:13px;line-height:1.9}
+.detail-cards{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+.detail-card{background:#3D4A52;padding:27px 25px;min-height:180px;border:1px solid #53616A}
+.detail-card>span{font-size:10px;letter-spacing:.18em;color:#2B70C9;font-weight:700}
+.detail-card h3,.spec-list h3{font:700 18px Manrope;color:#fff;margin:14px 0 8px}
+.detail-card p,.spec-list p{font-size:12px;line-height:1.8;color:#E1E5E7;margin:0}
+.detail-split{display:grid;grid-template-columns:.85fr 1.15fr;gap:70px;margin-top:100px;padding-top:75px;border-top:1px solid #68767E}
+.detail-split h2{font-size:clamp(2.2rem,4vw,3.5rem);margin:0 0 20px}
+.spec-list{display:grid;grid-template-columns:1fr 1fr;gap:28px 24px}
+.spec-list article{padding-bottom:20px;border-bottom:1px solid #68767E}
+.spec-list h3{margin-top:0}
+.detail-note{margin-top:65px;padding:25px 28px;background:#303C43;border-left:3px solid #185ABD}
+.detail-note strong{color:#fff;font:700 14px Manrope}
+.detail-note p{color:#E1E5E7;font-size:12px;line-height:1.8;margin:8px 0 0}
+.detail-back{display:flex;justify-content:space-between;align-items:center;margin-top:35px;gap:20px}
+.detail-back .under-link{margin:0}
+@media(max-width:760px){.detail-hero{min-height:330px}.detail-intro,.detail-split{grid-template-columns:1fr;gap:30px}.detail-cards,.spec-list{grid-template-columns:1fr}.detail-split{margin-top:65px;padding-top:50px}.detail-back{align-items:flex-start;flex-direction:column}}
