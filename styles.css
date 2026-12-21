@@ -174,3 +174,12 @@ html body, html body *:not(.brand-mark):not(.brand-mark span):not(.button-copper
 html body a:not(.button-copper):not(.button-dark):not(.nav-cta){color:#FFFFFF !important}
 html body input,html body select,html body textarea{color:#FFFFFF !important}
 html body input::placeholder,html body textarea::placeholder{color:#FFFFFF !important;opacity:.85}
+
+
+/* TXMOVEL — substitui todos os detalhes bronze/cobre por azul inspirado no Microsoft Word */
+:root{--brown:#185ABD;--copper:#185ABD}
+.brand-mark,.nav .nav-cta,.button-copper,.button-dark,.brand-footer .brand-mark{background:#185ABD!important;color:#FFFFFF!important}
+.brand-mark span,.nav-cta span{color:#FFFFFF!important}
+h1 em,h2 em,.nav a.active,.eyebrow,.service-no,.product-kicker,.card-arrow,.under-link,.under-link span,.contact-detail small,.check-list li:before{color:#2B70C9!important}
+.button-outline{border-color:#185ABD!important}
+.detail-icon{color:#185ABD!important}
