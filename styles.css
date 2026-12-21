@@ -143,3 +143,25 @@ body{background:#4B565D;color:#E0E4E6}
 .contact-form-wrap input::placeholder,.contact-form-wrap textarea::placeholder{color:#B6C0C5}
 .form-note{color:#D0D7DB}
 @media(max-width:760px){.nav{background:#252F35}}
+
+
+/* TXMOVEL — tipografia branca de alto contraste para leitura nítida */
+:root{--ink:#FFFFFF;--white:#FFFFFF;--muted:#E1E5E7;--line:#7D8990}
+body{color:#FFFFFF}
+h1,h2,h3,h4,p,li,label,strong,.brand-name,.contact-detail strong{color:#FFFFFF}
+.brand-name small,.intro-copy,.product-info>p,.service-card p,.product-tile p,.contact-aside>p.muted,.feature-panel>p:not(.eyebrow),.page-hero p:last-child,.footer-top>p,.footer-links a,.form-note{color:#E1E5E7}
+.site-header,.nav{background:#252F35}
+.nav a,.footer-links a,.light-link,.text-link{color:#FFFFFF}
+.section,.services{background:#46535B;color:#FFFFFF}
+.feature{background:#354149;color:#FFFFFF}
+.service-card,.product-tile,.product-feature,.contact-form-wrap{background:#3D4A52;color:#FFFFFF}
+.service-card h3,.product-tile h3,.contact-form-wrap h3,.contact-aside h2{color:#FFFFFF}
+.cta-band{background:#303C43;color:#FFFFFF}
+.footer{background:#202A30;color:#FFFFFF}
+.page-hero{color:#FFFFFF}
+.check-list li{color:#FFFFFF;border-color:#7D8990}
+.contact-form-wrap label{color:#FFFFFF}
+.contact-form-wrap input,.contact-form-wrap select,.contact-form-wrap textarea{background:#29363D;color:#FFFFFF;border-color:#87949B}
+.contact-form-wrap input::placeholder,.contact-form-wrap textarea::placeholder{color:#D5DADD}
+.contact-detail p{color:#E1E5E7}
+@media(max-width:760px){.nav{background:#252F35}}
