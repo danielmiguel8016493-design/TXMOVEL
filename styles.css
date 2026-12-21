@@ -183,3 +183,10 @@ html body input::placeholder,html body textarea::placeholder{color:#FFFFFF !impo
 h1 em,h2 em,.nav a.active,.eyebrow,.service-no,.product-kicker,.card-arrow,.under-link,.under-link span,.contact-detail small,.check-list li:before{color:#2B70C9!important}
 .button-outline{border-color:#185ABD!important}
 .detail-icon{color:#185ABD!important}
+
+
+/* Logótipo TXMOVEL */
+.brand{display:flex;align-items:center}
+.brand-logo{display:block;width:clamp(150px,19vw,245px);height:auto;max-height:68px;object-fit:contain}
+.brand-logo-footer{width:210px;max-height:76px}
+@media(max-width:760px){.brand-logo{width:155px;max-height:52px}.brand-logo-footer{width:185px;max-height:65px}}
