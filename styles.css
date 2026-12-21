@@ -30,3 +30,35 @@ body{background:#303030;color:#eeeeee}
 .contact-form-wrap input,.contact-form-wrap select,.contact-form-wrap textarea{border-color:#555;background:#2b2b2b;color:#eeeeee}
 .form-note{color:#aaa}
 @media(max-width:760px){.nav{background:#242424}}
+
+/* TXMOVEL — paleta refinada: aço e grafite, com castanho suave pontual */
+:root{--ink:#F0F0EE;--brown:#A88973;--copper:#A88973;--sand:#555C62;--paper:#30363B;--white:#F0F0EE;--muted:#B9BEC2;--line:#50575D}
+body{background:#30363B;color:#F0F0EE}
+.site-header,.nav{background:#202529;border-color:#454C52}
+.brand,.brand-footer{color:#F0F0EE}
+.brand-mark,.nav .nav-cta,.button-copper,.button-dark{background:#A88973;color:#202529}
+.brand-mark span,.nav-cta span{color:#202529}
+.nav a,.footer-links a{color:#D0D3D5}
+.nav a.active,.eyebrow,.service-no,.product-kicker,.card-arrow,.under-link,.under-link span,.contact-detail small,.check-list li:before{color:#A88973}
+.hero{color:#F0F0EE}
+.hero-shade{background:linear-gradient(90deg,rgba(20,24,27,.96),rgba(35,40,44,.82) 50%,rgba(35,40,44,.28))}
+.hero h1 em,.page-hero h1 em{color:#A88973}
+.light-link,.text-link{color:#F0F0EE}
+.section,.services,.service-card,.product-tile,.product-feature,.contact-form-wrap{background:#3A4147;color:#F0F0EE}
+.intro-copy,.product-info>p,.service-card p,.product-tile p,.contact-aside>p.muted{color:#B9BEC2}
+.feature{background:#30363B;color:#F0F0EE}
+.feature-panel>p:not(.eyebrow){color:#B9BEC2}
+.button-outline{border-color:#A88973;color:#F0F0EE}
+.cta-band{background:#262C30;color:#F0F0EE}
+.footer{background:#1D2226;color:#F0F0EE}
+.footer-top>p,.footer-links a{color:#B9BEC2}
+.brand-footer .brand-mark{background:#A88973}
+.page-hero{color:#F0F0EE}
+.page-hero:before{background:linear-gradient(90deg,rgba(24,29,33,.95),rgba(43,49,54,.68))}
+.page-hero p:last-child{color:#D0D3D5}
+.check-list li{border-color:#50575D;color:#D0D3D5}
+.detail-icon{background:#50575D;color:#A88973}
+.contact-form-wrap label{color:#F0F0EE}
+.contact-form-wrap input,.contact-form-wrap select,.contact-form-wrap textarea{border-color:#50575D;background:#292F34;color:#F0F0EE}
+.form-note{color:#AEB4B8}
+@media(max-width:760px){.nav{background:#202529}}
