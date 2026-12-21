@@ -165,3 +165,12 @@ h1,h2,h3,h4,p,li,label,strong,.brand-name,.contact-detail strong{color:#FFFFFF}
 .contact-form-wrap input::placeholder,.contact-form-wrap textarea::placeholder{color:#D5DADD}
 .contact-detail p{color:#E1E5E7}
 @media(max-width:760px){.nav{background:#252F35}}
+
+
+/* Cor branca forçada para todas as palavras e elementos de texto */
+html body, html body *:not(.brand-mark):not(.brand-mark span):not(.button-copper):not(.button-dark):not(.nav-cta):not(.eyebrow):not(.service-no):not(.product-kicker):not(.card-arrow):not(.under-link):not(.under-link span):not(.contact-detail small):not(.check-list li:before){
+  color:#FFFFFF !important;
+}
+html body a:not(.button-copper):not(.button-dark):not(.nav-cta){color:#FFFFFF !important}
+html body input,html body select,html body textarea{color:#FFFFFF !important}
+html body input::placeholder,html body textarea::placeholder{color:#FFFFFF !important;opacity:.85}
