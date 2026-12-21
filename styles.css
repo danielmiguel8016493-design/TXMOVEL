@@ -223,3 +223,23 @@ h1 em,h2 em,.nav a.active,.eyebrow,.service-no,.product-kicker,.card-arrow,.unde
 .detail-back{display:flex;justify-content:space-between;align-items:center;margin-top:35px;gap:20px}
 .detail-back .under-link{margin:0}
 @media(max-width:760px){.detail-hero{min-height:330px}.detail-intro,.detail-split{grid-template-columns:1fr;gap:30px}.detail-cards,.spec-list{grid-template-columns:1fr}.detail-split{margin-top:65px;padding-top:50px}.detail-back{align-items:flex-start;flex-direction:column}}
+
+/* Conteúdo técnico expandido e esquemas ilustrativos 2D */
+.technical-section{display:grid;grid-template-columns:.82fr 1.18fr;gap:58px;align-items:start;margin-top:82px;padding-top:68px;border-top:1px solid #78858C}
+.technical-section:first-of-type{margin-top:55px}
+.technical-section h2{font-size:clamp(2rem,3.6vw,3.35rem);line-height:1.12;margin:0 0 18px}
+.technical-section>div:first-child>p:last-child{font-size:13px;line-height:1.9;color:#E1E5E7}
+.technical-heading{grid-column:1/-1;display:grid;grid-template-columns:.82fr 1.18fr;gap:58px;align-items:center}
+.technical-visual{margin:0;background:#303C43;border:1px solid #687780;padding:18px 22px}
+.technical-visual svg{display:block;width:100%;height:auto;max-height:390px}
+.technical-visual figcaption{font-size:10px;line-height:1.6;color:#D0D7DB;margin-top:12px;border-top:1px solid #53616A;padding-top:10px}
+.technical-copy{display:grid;grid-template-columns:1fr 1fr;gap:24px 28px}
+.technical-copy article{padding:0 0 18px;border-bottom:1px solid #78858C}
+.technical-copy h3{font:700 17px Manrope;margin:0 0 9px;color:#fff}
+.technical-copy p{font-size:12px;line-height:1.85;color:#E1E5E7;margin:0}
+.technical-table-wrap{overflow-x:auto}
+.technical-table{width:100%;border-collapse:collapse;font-size:12px;line-height:1.7;min-width:540px}
+.technical-table th{text-align:left;color:#fff;background:#303C43;padding:14px;border-bottom:2px solid #185ABD}
+.technical-table td{padding:14px;border-bottom:1px solid #78858C;color:#E1E5E7;vertical-align:top}
+.technical-table td:first-child{font-weight:700;color:#fff;white-space:nowrap}
+@media(max-width:760px){.technical-section,.technical-heading{grid-template-columns:1fr;gap:28px;margin-top:58px;padding-top:45px}.technical-copy{grid-template-columns:1fr}.technical-visual{padding:12px}.technical-visual svg{max-height:none}}
