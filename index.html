@@ -7,11 +7,45 @@
   <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="icon" type="image/png" href="assets/logo.png"><link rel="apple-touch-icon" href="assets/logo.png"><link rel="stylesheet" href="styles.css">
+
+<style>
+.about-company{background:#3D4A52;color:#fff}
+.about-company-grid{display:grid;grid-template-columns:1fr 1fr;gap:85px;align-items:start}
+.about-company h2{font-size:clamp(2.3rem,4vw,3.7rem);line-height:1.13}
+.about-company h2 em{color:#2B70C9;font-style:normal}
+.about-company-copy p{color:#fff;line-height:1.9;font-size:14px;margin-bottom:17px}
+.about-values{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:55px;padding-top:28px;border-top:1px solid #718089}
+.about-values div{display:flex;flex-direction:column;gap:8px}
+.about-values span{color:#2B70C9;font-size:11px;font-weight:700;letter-spacing:.15em}
+.about-values strong{color:#fff;font:700 17px Manrope,sans-serif}
+.about-values p{color:#d9dfe2;font-size:12px;margin:0}
+@media(max-width:760px){.about-company-grid,.about-values{grid-template-columns:1fr;gap:25px}.about-values{margin-top:35px}}
+</style>
 </head>
 <body>
 <header class="site-header"><a class="brand" href="index.html"><img class="brand-logo" src="assets/logo.png" alt="TXMOVÉL — Engenharia e Materiais"></a><button class="menu-toggle" aria-label="Abrir menu" aria-expanded="false">☰</button><nav class="nav"><a class="active" href="index.html">Início</a><a href="produtos.html">Produtos</a><a href="contactos.html">Contactos</a><a class="nav-cta" href="contactos.html">Pedir orçamento <span>↗</span></a></nav></header>
 <main>
 <section class="hero"><div class="hero-shade"></div><div class="container hero-content"><p class="eyebrow light">SOLUÇÕES METÁLICAS · CONSTRUÇÃO · INFRAESTRUTURAS</p><h1>Estruturas que<br><em>iluminam o futuro.</em></h1><p class="hero-copy">Materiais metálicos e soluções para construção, com especial atenção a postes de iluminação pública e infraestruturas urbanas.</p><div class="hero-actions"><a class="button button-copper" href="produtos.html">Explorar produtos <span>↗</span></a><a class="text-link light-link" href="contactos.html">Fale com a nossa equipa <span>→</span></a></div></div><div class="hero-caption"><span>TXMOVEL</span><span>ENGENHARIA METÁLICA</span></div></section>
+<section class="about-company section" id="sobre">
+  <div class="container">
+    <div class="about-company-grid">
+      <div>
+        <p class="eyebrow">SOBRE A TXMOVEL</p>
+        <h2>Uma empresa focada<br><em>em soluções que constroem.</em></h2>
+      </div>
+      <div class="about-company-copy">
+        <p>A TXMOVEL é uma empresa dedicada ao fornecimento de materiais metálicos e soluções para a construção e infraestruturas. A nossa actividade abrange materiais e estruturas metálicas, com especial atenção a postes de iluminação pública.</p>
+        <p>Trabalhamos com o compromisso de disponibilizar soluções adequadas às necessidades de cada projecto, valorizando a qualidade dos produtos, a funcionalidade e a durabilidade.</p>
+        <p>Queremos ser um parceiro de confiança para empresas, profissionais e instituições que procuram materiais e soluções para desenvolver os seus projectos em Angola.</p>
+      </div>
+    </div>
+    <div class="about-values">
+      <div><span>01</span><strong>Qualidade</strong><p>Atenção à qualidade e à adequação dos materiais.</p></div>
+      <div><span>02</span><strong>Compromisso</strong><p>Foco nas necessidades e objectivos de cada projecto.</p></div>
+      <div><span>03</span><strong>Confiança</strong><p>Relações profissionais construídas com seriedade.</p></div>
+    </div>
+  </div>
+</section>
 <section class="intro section"><div class="container intro-grid"><div><p class="eyebrow">QUEM SOMOS</p><h2>Metal com propósito.<br><em>Qualidade em cada detalhe.</em></h2></div><div class="intro-copy"><p>A TXMOVEL apresenta soluções e materiais metálicos orientados para os desafios da construção e das infraestruturas. Trabalhamos para aproximar projetos exigentes de produtos funcionais, resistentes e adequados a cada aplicação.</p><a class="under-link" href="contactos.html">Conheça a nossa abordagem <span>↗</span></a></div></div></section>
 <section class="feature"><div class="feature-image"></div><div class="feature-panel"><p class="eyebrow light">DESTAQUE TXMOVEL</p><h2>Iluminação pública.<br><em>Presença, segurança<br>e durabilidade.</em></h2><p>Postes metálicos para projetos de iluminação de ruas, avenidas, espaços públicos e áreas exteriores.</p><a class="button button-outline" href="produtos.html#postes">Ver postes de iluminação <span>↗</span></a></div></section>
 <section class="section services"><div class="container"><div class="section-heading"><div><p class="eyebrow">O QUE DISPONIBILIZAMOS</p><h2>Soluções para construir<br><em>com confiança.</em></h2></div><a class="under-link" href="produtos.html">Ver todos os produtos ↗</a></div><div class="service-grid"><a class="service-card" href="produtos.html#postes"><span class="service-no">01 / ILUMINAÇÃO</span><div class="service-photo photo-poles"></div><h3>Postes de iluminação</h3><p>Postes metálicos para iluminação pública e exterior.</p><span class="card-arrow">↗</span></a><a class="service-card" href="produtos.html#estruturas"><span class="service-no">02 / ESTRUTURAS</span><div class="service-photo photo-structures"></div><h3>Estruturas metálicas</h3><p>Componentes e soluções para aplicações construtivas.</p><span class="card-arrow">↗</span></a><a class="service-card" href="produtos.html#materiais"><span class="service-no">03 / MATERIAIS</span><div class="service-photo photo-materials"></div><h3>Materiais metálicos</h3><p>Produtos metálicos para diferentes necessidades de obra.</p><span class="card-arrow">↗</span></a></div></div></section>
